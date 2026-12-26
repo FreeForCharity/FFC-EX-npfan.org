@@ -40,4 +40,12 @@ export type HoldingPage = {
   openToOthers: boolean
 }
 
-export const holdingPage: HoldingPage | null = null
+export const holdingPage: HoldingPage | null = {
+  domain: 'npfan.org',
+  originalUser: '',
+  appliedOn: 'November 2023',
+  originalUse: '',
+  lastSeenWorking: '',
+  archiveUrl: '',
+  openToOthers: true,
+}
