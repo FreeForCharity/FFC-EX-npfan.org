@@ -212,8 +212,8 @@ export const siteConfig: SiteConfig = {
     'This web address, npfan.org, has no website right now. It is being looked after for its original group.',
   shortDescription:
     'This web address, npfan.org, has no website right now. It is being looked after for its original group.',
-  // The project address until this repository serves the domain itself (public/CNAME).
-  url: 'https://freeforcharity.github.io',
+  // Served at its own domain, named in public/CNAME.
+  url: 'https://npfan.org',
   twitterHandle: '',
   contactEmail: '',
   keywords: ['nonprofit', 'charity', 'npfan.org'],

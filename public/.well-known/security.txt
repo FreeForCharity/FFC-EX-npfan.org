@@ -20,7 +20,7 @@
 
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://freeforcharity.github.io/FFC-EX-npfan.org/.well-known/security.txt
-Canonical: https://freeforcharity.github.io/FFC-EX-npfan.org/security.txt
-Policy: https://freeforcharity.github.io/FFC-EX-npfan.org/vulnerability-disclosure-policy
-Acknowledgments: https://freeforcharity.github.io/FFC-EX-npfan.org/security-acknowledgements
+Canonical: https://npfan.org/.well-known/security.txt
+Canonical: https://npfan.org/security.txt
+Policy: https://npfan.org/vulnerability-disclosure-policy
+Acknowledgments: https://npfan.org/security-acknowledgements
